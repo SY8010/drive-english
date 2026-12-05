@@ -15,7 +15,7 @@
 여러 개는 `?demo&fast&debug`처럼 붙임.
 
 ## 음성 명령 (영어, 그 말만 했을 때)
-`repeat` 다시 듣기 · `skip` 넘어가기 · `stop session` 끝내기
+`repeat` 다시 듣기 · `skip` 넘어가기 · `next` 따라 말하기를 끝내고 다음 문장 · `stop session` 끝내기
 
 ## 개발 메모
 - 문장 고치기: `tools/sentences.txt` 수정 → `node tools/build_sentences.mjs`

@@ -14,8 +14,11 @@ const FLAGS = {
 };
 const CONFIG = {
   level: 2,                 // 시작 수준 (2단계부터 저장·자동 조정)
-  waitMs: 5000,             // 말을 시작할 때까지 기다리는 시간 (2단계부터 자동 조정)
-  shadowWaitMs: 2500,       // 따라 말하기: 이만큼 조용하면 다음으로
+  waitMs: 10000,            // 말을 시작할 때까지 기다리는 시간 (2단계부터 자동 조정)
+  tailMs: 2000,             // 말하다 멈춰도 이만큼은 더 기다림
+  lookMs: 1500,             // 정답을 들려준 뒤 잠깐 볼 시간
+  shadowWaitMs: 5000,       // 따라 말하기: 이만큼 조용하면 다음으로
+  shadowMax: 5,             // 따라 말하기 최대 횟수
   sessionMin: 20,
   drillShare: 0.75,         // 20분 중 드릴 15분
 };
@@ -44,6 +47,7 @@ function setAnswer(text) {
   el.style.fontSize = (vw * base) + 'px';
 }
 function setSub(html) { $('sub').innerHTML = html || ''; }
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
 function showKeyboard() {
   const form = $('kbd');
@@ -90,12 +94,12 @@ function updateTop() {
 async function hearAnswer(item) {
   for (;;) {
     setStatus('말하세요', 'speak');
-    const r = await listen({ startTimeout: CONFIG.waitMs });
+    const r = await listen({ startTimeout: CONFIG.waitMs, tailMs: CONFIG.tailMs });
     if (r.cancelled || stopRequested) return { stop: true };
     const cmd = parseCommand(r.text);
     if (cmd) log('명령: ' + cmd);
     if (cmd === 'repeat') { setStatus('문제 듣기', 'ask'); setSub(''); await speak(item.ko, 'ko-KR'); if (stopRequested) return { stop: true }; continue; }
-    if (cmd === 'skip') return { text: '', skipped: true };
+    if (cmd === 'skip' || cmd === 'next') return { text: '', skipped: true };
     if (cmd === 'stop' || cmd === 'talk') { stopRequested = true; return { stop: true }; } // 역할극은 4단계에서 연결
     log(r.timedOut ? '대기 시간 지남' : '인식: ' + r.text);
     return { text: r.text, timedOut: r.timedOut };
@@ -123,24 +127,25 @@ async function runItem(item) {
   setStatus(res.pass ? '통과' : '정답', res.pass ? 'pass' : 'fail');
   setAnswer(item.en);
   setSub((heard.text ? '내가 한 말: <b>' + esc(heard.text) + '</b><br>' : '') + esc(item.ko));
-  if (res.exact) {
-    await speak('Perfect.', 'en-US'); // 똑같이 말했으면 다시 들려주지 않고 넘어감
-  } else {
-    if (res.pass) await speak('Good.', 'en-US');
-    if (stopRequested) return;
-    await speak(item.en, 'en-US');
-    if (stopRequested) return;
-    // 6. 따라 말하기 (판정하지 않음)
-    for (let again = 0; again < 2; again++) {
-      setStatus('따라 말하기', 'speak');
-      const r = await listen({ startTimeout: CONFIG.shadowWaitMs, idleMs: 2500, maxMs: 15000 });
-      if (r.cancelled || stopRequested) return;
-      const cmd = parseCommand(r.text);
-      if (cmd === 'stop' || cmd === 'talk') { stopRequested = true; return; }
-      if (cmd === 'repeat') { setStatus('정답', res.pass ? 'pass' : 'fail'); await speak(item.en, 'en-US'); if (stopRequested) return; continue; }
-      break;
-    }
+  if (res.exact) await speak('Perfect.', 'en-US');
+  else if (res.pass) await speak('Good.', 'en-US');
+  if (stopRequested) return;
+  await speak(item.en, 'en-US');
+  if (stopRequested) return;
+  await sleep(CONFIG.lookMs);
+  // 6. 따라 말하기 (판정하지 않음). 말할 때마다 다시 기다려 주고, 조용하면 다음으로.
+  //    "repeat" 정답 다시 듣기 · "next" 바로 다음 문장
+  for (let n = 0; n < CONFIG.shadowMax && !stopRequested; n++) {
+    setStatus('따라 말하기', 'speak');
+    const r = await listen({ startTimeout: CONFIG.shadowWaitMs, idleMs: 2500, tailMs: 1200, maxMs: 20000 });
+    setSub(esc(item.ko));
+    if (r.cancelled || stopRequested) return;
+    const cmd = parseCommand(r.text);
+    if (cmd === 'stop' || cmd === 'talk') { stopRequested = true; return; }
+    if (cmd === 'repeat') { setStatus('정답', res.pass ? 'pass' : 'fail'); await speak(item.en, 'en-US'); continue; }
+    if (cmd === 'next' || cmd === 'skip' || r.timedOut || !r.text) break;
   }
+  if (stopRequested) return;
   session.queue.report(item, res.pass);
   updateTop();
 }

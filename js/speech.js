@@ -12,7 +12,7 @@ const opts = {
 };
 export function configure(o) { Object.assign(opts, o); }
 
-const COMMANDS = { 'repeat': 'repeat', 'skip': 'skip', "let's talk": 'talk', 'lets talk': 'talk', 'let us talk': 'talk', 'stop session': 'stop' };
+const COMMANDS = { 'next': 'next', 'repeat': 'repeat', 'skip': 'skip', "let's talk": 'talk', 'lets talk': 'talk', 'let us talk': 'talk', 'stop session': 'stop' };
 // 발화 전체가 명령어와 같을 때만 명령으로 봄
 export function parseCommand(text) {
   const t = String(text || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[^a-z' ]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -84,7 +84,8 @@ function joinResults(results) {
 }
 
 // startTimeout 안에 말을 시작하지 않으면 timedOut. 말을 시작하면 끝날 때까지 기다림.
-export function listen({ startTimeout = 5000, idleMs = 3500, maxMs = 30000 } = {}) {
+// tailMs: 한 마디가 끝난 뒤에도 이만큼은 더 기다림(말하다가 잠깐 멈추고 생각할 시간).
+export function listen({ startTimeout = 5000, idleMs = 3500, tailMs = 2000, maxMs = 40000 } = {}) {
   return new Promise(resolve => {
     const SR = recognitionClass();
     const kb = opts.keyboard;
@@ -112,14 +113,13 @@ export function listen({ startTimeout = 5000, idleMs = 3500, maxMs = 30000 } = {
     function startRec() {
       if (done || !SR || opts.micBlocked) return;
       rec = new SR();
-      rec.lang = 'en-US'; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+      rec.lang = 'en-US'; rec.interimResults = true; rec.continuous = true; rec.maxAlternatives = 1;
       rec.onresult = e => {
         const r = joinResults(e.results);
         if (!r.text) return;
         text = r.text; markStarted(); opts.onInterim(text);
         clearTimeout(tIdle);
-        if (r.allFinal) fin({ text });
-        else tIdle = setTimeout(() => fin({ text }), idleMs);
+        tIdle = setTimeout(() => fin({ text }), r.allFinal ? tailMs : idleMs);
       };
       rec.onerror = e => {
         if (e.error !== 'no-speech' && e.error !== 'aborted') opts.log('듣기 오류: ' + e.error);

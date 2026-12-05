@@ -45,6 +45,7 @@ test('모든 모범 문장은 자기 자신으로 통과하고 핵심 단어가 
 test('음성 명령: 발화 전체가 같을 때만', () => {
   assert.equal(parseCommand('Repeat.'), 'repeat');
   assert.equal(parseCommand('skip'), 'skip');
+  assert.equal(parseCommand('Next.'), 'next');
   assert.equal(parseCommand("Let's talk"), 'talk');
   assert.equal(parseCommand('stop session'), 'stop');
   assert.equal(parseCommand('could you repeat that'), null);
