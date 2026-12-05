@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f14">
+<title>운전 영어</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="home" class="screen">
+  <h1>운전 영어</h1>
+  <p id="plan" class="plan"></p>
+  <button id="startBtn" class="big primary" type="button">시작</button>
+  <p id="homeMsg" class="msg"></p>
+</main>
+
+<main id="session" class="screen" hidden>
+  <div class="top"><span id="count"></span><span id="timeLeft"></span></div>
+  <div id="status" class="status"></div>
+  <div id="answer" class="answer"></div>
+  <div id="sub" class="sub"></div>
+  <button id="stopBtn" class="big ghost" type="button">끝내기</button>
+</main>
+
+<main id="done" class="screen" hidden>
+  <h1>오늘 연습 끝</h1>
+  <p id="doneStats" class="plan"></p>
+  <div id="doneList" class="list"></div>
+  <button id="againBtn" class="big primary" type="button">처음으로</button>
+</main>
+
+<form id="kbd" class="kbd" hidden autocomplete="off">
+  <input id="kbdInput" type="text" placeholder="영어로 입력 후 Enter (테스트용)" autocapitalize="off" autocorrect="off" spellcheck="false">
+  <button type="submit">입력</button>
+</form>
+<pre id="debug" class="debug" hidden></pre>
+<div id="ver" class="ver"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

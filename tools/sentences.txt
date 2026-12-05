@@ -1,0 +1,301 @@
+# 형식: 수준|소재|한국어|영어   (# 으로 시작하는 줄은 무시)
+1|travel|실례합니다, 화장실이 어디예요?|Excuse me, where is the restroom?
+1|travel|이거 얼마예요?|How much is this one?
+1|travel|체크인하고 싶어요.|I'd like to check in, please.
+1|travel|창가 자리로 주세요.|I'd like a window seat, please.
+1|travel|물 좀 주시겠어요?|Can I have some water, please?
+1|travel|계산서 주세요.|Can I have the check, please?
+1|travel|여기서 사진 찍어도 돼요?|Can I take a picture here?
+1|travel|공항이 여기서 얼마나 멀어요?|How far is the airport from here?
+1|travel|카드로 계산할게요.|I'll pay with my card.
+1|travel|이 주소로 가 주세요.|Please take me to this address.
+1|travel|오늘 밤 예약했어요.|I have a reservation for tonight.
+1|travel|와이파이 비밀번호가 뭐예요?|What is the Wi-Fi password?
+1|travel|가방을 잃어버린 것 같아요.|I think I lost my bag.
+1|travel|영수증 좀 주시겠어요?|Could I get a receipt, please?
+1|travel|이걸로 할게요.|I'll take this one, please.
+1|travel|여기 앉아도 돼요?|Is it okay to sit here?
+1|travel|조식은 몇 시에 시작해요?|What time does breakfast start?
+1|travel|가장 가까운 지하철역이 어디예요?|Where is the nearest subway station?
+1|travel|이틀 밤 묵을 거예요.|I'm staying for two nights.
+1|travel|메뉴판 좀 볼 수 있을까요?|Could I see the menu, please?
+1|travel|여기서 세워 주시면 돼요.|You can stop right here, please.
+1|travel|여기에 짐을 맡길 수 있나요?|Can I leave my bags here?
+1|travel|이 비행기 탑승구가 어디예요?|Where is the gate for this flight?
+1|travel|더 작은 사이즈 있어요?|Do you have a smaller size?
+1|travel|택시 좀 불러 주시겠어요?|Could you call a taxi for me?
+1|travel|출장으로 왔어요.|I'm here on a business trip.
+1|travel|이거 포장해 갈 수 있나요?|Can I get this to go?
+1|travel|여기서 뭐가 맛있어요?|What do you recommend here?
+1|travel|체크아웃은 몇 시예요?|What time is the checkout?
+1|travel|실례합니다, 길을 잃은 것 같아요.|Excuse me, I think I'm lost.
+1|daily|오늘 날씨 정말 좋네요.|The weather is really nice today.
+1|daily|저 지금 좀 바빠요.|I'm a little busy right now.
+1|daily|지난 주말에 뭐 했어요?|What did you do last weekend?
+1|daily|커피 마시러 갈래요?|Do you want to get coffee?
+1|daily|어젯밤에 잠을 잘 못 잤어요.|I didn't sleep well last night.
+1|daily|지금 배가 너무 고파요.|I'm really hungry right now.
+1|daily|다시 한번 말해 줄래요?|Could you say that again, please?
+1|daily|금방 돌아올게요.|I'll be back in a minute.
+1|daily|좋은 생각인 것 같아요.|That sounds like a good idea.
+1|daily|저는 보통 일곱 시에 일어나요.|I usually get up at seven.
+1|daily|요즘 어떻게 지냈어요?|How have you been these days?
+1|daily|도와줘서 정말 고마워요.|Thank you so much for your help.
+1|daily|늦어서 정말 미안해요.|I'm so sorry I'm late.
+1|daily|지금 집에 가는 길이에요.|I'm on my way home now.
+1|daily|그 영화 벌써 봤어요?|Have you seen that movie yet?
+1|daily|오늘 좀 피곤하네요.|I'm feeling a little tired today.
+1|daily|무슨 일 하세요?|What do you do for work?
+1|daily|내일 시간 있어요?|Do you have time tomorrow?
+1|work|회의는 세 시에 시작해요.|The meeting starts at three o'clock.
+1|work|이메일로 보내 드릴게요.|I'll send it to you by email.
+1|work|간단한 질문이 하나 있어요.|I have a quick question.
+1|work|만나서 정말 반갑습니다.|It's really nice to meet you.
+1|work|잠깐 얘기할 수 있어요?|Can we talk for a minute?
+1|work|제가 확인해 볼게요.|Let me check on that.
+1|work|죄송해요, 그건 제 실수였어요.|Sorry, that was my mistake.
+1|work|오늘 안에 끝낼게요.|I'll finish it by today.
+1|work|제 화면 보이세요?|Can you see my screen?
+1|work|내일 다시 연락드릴게요.|I'll get back to you tomorrow.
+1|work|저는 영업팀에서 일해요.|I work on the sales team.
+1|work|오늘 시간 내 주셔서 감사합니다.|Thank you for your time today.
+2|travel|가장 가까운 약국이 어디 있는지 아세요?|Do you know where the nearest pharmacy is?
+2|travel|더 조용한 방으로 바꿀 수 있을까요?|Can I change to a quieter room, please?
+2|travel|시내로 가는 버스가 있나요?|Is there a bus that goes downtown?
+2|travel|체크아웃을 한 시간 늦게 해도 될까요?|Can I check out one hour later?
+2|travel|이 근처에 괜찮은 식당 있어요?|Is there a good restaurant near here?
+2|travel|제 방 에어컨이 작동하지 않아요.|The air conditioner in my room isn't working.
+2|travel|다음 기차는 몇 시에 출발해요?|What time does the next train leave?
+2|travel|이 가방을 비행기에 가지고 타도 되나요?|Can I bring this bag on the plane?
+2|travel|두 명 앉을 자리 있나요?|Do you have a table for two people?
+2|travel|여기서 박물관까지 걸어갈 수 있어요?|Can I walk to the museum from here?
+2|travel|공항 가는 셔틀은 몇 시에 있어요?|What time is the shuttle to the airport?
+2|travel|이거 다른 색으로도 있나요?|Do you have this in a different color?
+2|travel|수건을 몇 장 더 받을 수 있을까요?|Could I get a few more towels, please?
+2|travel|여기서 일주일 동안 머물 계획이에요.|I'm planning to stay here for a week.
+2|travel|이 음식에 땅콩이 들어가나요?|Does this dish have any peanuts in it?
+2|travel|이 근처에서 환전은 어디서 할 수 있어요?|Where can I exchange some money around here?
+2|travel|제 비행기가 두 시간 지연됐어요.|My flight was delayed by two hours.
+2|travel|통로 쪽 자리로 바꿀 수 있을까요?|Could I change to an aisle seat, please?
+2|travel|내일 여섯 시에 모닝콜 부탁드려요.|I'd like a wake-up call at six tomorrow.
+2|travel|이거 환불받고 싶은데요.|I'd like to get a refund for this.
+2|travel|미터기를 켜 주시겠어요?|Could you turn on the meter, please?
+2|travel|거기까지 가는 데 요금이 얼마나 들어요?|How much does it cost to get there?
+2|travel|짐 찾는 곳이 어디인지 알려 주세요.|Please tell me where the baggage claim is.
+2|travel|너무 맵지 않게 해 주실 수 있나요?|Can you make it not too spicy, please?
+2|travel|저는 회의 때문에 사흘 동안 왔어요.|I'm here for three days for a meeting.
+2|travel|제 방에 뜨거운 물이 안 나와요.|There's no hot water in my room.
+2|travel|표 두 장을 예매하고 싶어요.|I'd like to book two tickets, please.
+2|travel|이 줄이 체크인하는 줄 맞나요?|Is this the right line for check-in?
+2|travel|조금 더 싼 걸 보여 주시겠어요?|Could you show me something a little cheaper?
+2|travel|호텔에 지갑을 두고 온 것 같아요.|I think I left my wallet at the hotel.
+2|daily|저는 주말마다 가족이랑 시간을 보내요.|I spend time with my family every weekend.
+2|daily|오늘 저녁에 뭐 먹고 싶어요?|What do you want to eat for dinner tonight?
+2|daily|요즘 운동을 시작하려고 하고 있어요.|I'm trying to start working out these days.
+2|daily|어제 친구랑 저녁을 먹었어요.|I had dinner with a friend yesterday.
+2|daily|퇴근하고 보통 뭐 해요?|What do you usually do after work?
+2|daily|이번 주말에 비가 올 것 같아요.|I think it's going to rain this weekend.
+2|daily|그 얘기는 처음 들어 봐요.|That's the first time I've heard that.
+2|daily|오늘 아침에 휴대폰을 집에 두고 왔어요.|I left my phone at home this morning.
+2|daily|저는 매운 음식을 그렇게 좋아하지 않아요.|I don't really like spicy food that much.
+2|daily|지난달에 새집으로 이사했어요.|I moved to a new place last month.
+2|daily|요즘 잠을 충분히 못 자고 있어요.|I haven't been getting enough sleep these days.
+2|daily|내일 아침에 일찍 일어나야 해요.|I have to get up early tomorrow morning.
+2|daily|길이 막혀서 조금 늦을 거예요.|Traffic is bad, so I'll be a little late.
+2|daily|그 식당은 항상 사람이 많아요.|That restaurant is always full of people.
+2|daily|방금 아이를 학교에 데려다줬어요.|I just dropped my kid off at school.
+2|daily|휴가 때 어디로 갈 거예요?|Where are you going for your vacation?
+2|daily|저는 커피 없이는 하루를 시작할 수 없어요.|I can't start my day without coffee.
+2|daily|시간 있을 때 전화해 줄래요?|Can you call me when you have time?
+2|work|오늘 오후까지 그 파일을 보내 드릴게요.|I'll send you the file by this afternoon.
+2|work|회의를 다음 주로 옮길 수 있을까요?|Can we move the meeting to next week?
+2|work|이 부분을 한 번 더 설명해 주시겠어요?|Could you explain this part one more time?
+2|work|이 프로젝트 담당자가 저예요.|I'm the one in charge of this project.
+2|work|일정에 대해 잠깐 얘기하시죠.|Let's talk about the schedule for a minute.
+2|work|그건 팀장님께 확인해 봐야 해요.|I need to check that with my manager.
+2|work|죄송하지만 그날은 다른 일정이 있어요.|Sorry, but I have other plans that day.
+2|work|제안서 잘 받았습니다. 감사합니다.|I received your proposal, thanks a lot.
+2|work|마감이 언제인지 알려 주세요.|Please let me know when the deadline is.
+2|work|회의 전에 자료를 읽어 봤어요.|I read the materials before the meeting.
+2|work|우리 팀에는 다섯 명이 있어요.|There are five people on our team.
+2|work|이 문제는 내일까지 처리하겠습니다.|I'll take care of this problem by tomorrow.
+3|travel|방이 아직 준비되지 않았다면 짐을 여기 맡기고 싶어요.|If my room isn't ready yet, I'd like to leave my bags here.
+3|travel|제가 주문한 음식이 너무 짜서 다른 걸로 하고 싶어요.|The food I ordered is too salty, so I'd like something else.
+3|travel|비행기를 놓쳤는데 다음 비행기를 탈 수 있을까요?|I missed my flight, so can I get on the next one?
+3|travel|공항에 가야 하는데 택시로 얼마나 걸려요?|I need to get to the airport, so how long does a taxi take?
+3|travel|인터넷으로 예약했는데 확인 메일을 받지 못했어요.|I booked online, but I didn't get a confirmation email.
+3|travel|제가 예약한 방은 바다가 보이는 방이었어요.|The room that I booked was supposed to have an ocean view.
+3|travel|창문이 안 열려서 방이 너무 더워요.|The room is too hot because the window doesn't open.
+3|travel|이 표로 박물관에 들어갈 수 있는지 알고 싶어요.|I'd like to know if I can enter the museum with this ticket.
+3|travel|지하철 표를 어떻게 사는지 알려 주시겠어요?|Could you show me how to buy a ticket for the subway?
+3|travel|현금이 없는데 신용카드도 받으시나요?|I don't have any cash, so do you take credit cards?
+3|travel|어제 산 셔츠가 너무 작아서 교환하고 싶어요.|The shirt I bought yesterday is too small, so I'd like to exchange it.
+3|travel|회의가 일찍 끝나면 시내를 둘러보고 싶어요.|If the meeting ends early, I want to look around downtown.
+3|travel|제 가방이 도착하지 않았는데 어디에 신고해야 하나요?|My bag didn't arrive, so where should I report it?
+3|travel|주문한 지 삼십 분이 넘었는데 음식이 아직 안 나왔어요.|We ordered over thirty minutes ago, but our food hasn't come yet.
+3|travel|문이 잠겨서 못 들어가는데 방 열쇠를 하나 더 받을 수 있을까요?|I'm locked out, so could I get another key for my room?
+3|travel|이 집에서 가장 유명한 음식을 추천해 주세요.|Please recommend the dish that this place is most famous for.
+3|travel|길을 건넌 다음에 어느 쪽으로 가야 하나요?|After I cross the street, which way should I go?
+3|travel|옆방이 너무 시끄러워서 잠을 잘 수가 없어요.|I can't sleep because the room next door is too loud.
+3|travel|비가 오면 투어가 취소되는지 알고 싶어요.|I want to know if the tour is canceled when it rains.
+3|travel|미국은 이번이 처음이고 일주일 동안 머물 거예요.|This is my first time in the US, and I'm staying for a week.
+3|travel|제 이름으로 없으면 회사 이름으로 확인해 주세요.|If it's not under my name, please check under my company's name.
+3|travel|어디서 내리는지 모르니까 도착하면 알려 주시겠어요?|I don't know my stop, so could you tell me when we arrive?
+3|travel|이게 중앙역으로 가는 버스 맞나요?|Is this the bus that goes to the central station?
+3|travel|계산서에 제가 주문하지 않은 음식이 있어요.|There's a dish on this bill that I didn't order.
+3|travel|늦게 도착할 것 같은데 방을 잡아 두실 수 있나요?|I'll arrive late, so could you hold my room for me?
+3|travel|근처에 늦게까지 여는 가게가 있는지 아세요?|Do you know if there's a store nearby that stays open late?
+3|travel|충전기를 깜빡했는데 빌릴 수 있는 게 있을까요?|I forgot my charger, so is there one I could borrow?
+3|travel|줄이 너무 길어서 비행기를 놓칠까 봐 걱정돼요.|The line is so long that I'm worried I'll miss my flight.
+3|travel|가능하면 돌아가는 비행기를 하루 뒤로 바꾸고 싶어요.|I'd like to change my return flight to a day later, if possible.
+3|travel|가격표에는 이십 달러라고 돼 있는데 왜 더 비싼가요?|The tag says twenty dollars, so why is it more expensive?
+3|daily|시간 있으면 이번 주말에 같이 저녁 먹어요.|If you have time, let's have dinner together this weekend.
+3|daily|어제 본 영화는 기대했던 것보다 훨씬 좋았어요.|The movie I saw yesterday was much better than I expected.
+3|daily|비가 올 것 같으니까 우산을 가져가는 게 좋겠어요.|It looks like rain, so you should take an umbrella.
+3|daily|아침에 운동을 하면 하루 종일 기분이 좋아요.|When I work out in the morning, I feel good all day.
+3|daily|지난주에 감기에 걸려서 며칠 동안 집에 있었어요.|I caught a cold last week, so I stayed home for a few days.
+3|daily|제가 어렸을 때 살던 동네는 아주 조용했어요.|The neighborhood where I lived as a kid was very quiet.
+3|daily|일이 끝나면 아이들과 시간을 보내려고 노력해요.|I try to spend time with my kids after I finish work.
+3|daily|차가 안 막히면 삼십 분 뒤에 도착할 거예요.|If there's no traffic, I'll be there in thirty minutes.
+3|daily|요즘 너무 바빠서 친구들을 만날 시간이 없어요.|I've been so busy lately that I have no time to see friends.
+3|daily|그 식당은 예약을 안 하면 오래 기다려야 해요.|You have to wait a long time if you don't book that restaurant.
+3|daily|휴대폰이 고장 나서 새 걸 사야 할 것 같아요.|My phone is broken, so I think I need to buy a new one.
+3|daily|날씨가 선선해서 저는 가을을 제일 좋아해요.|My favorite season is fall because the weather is cool.
+3|daily|저녁을 먹은 다음에는 보통 삼십 분쯤 걸어요.|After I eat dinner, I usually walk for about thirty minutes.
+3|daily|영어로 말하는 건 아직 어렵지만 매일 연습해요.|Speaking English is still hard, but I practice every day.
+3|daily|이번 주말에 날씨가 좋으면 가족이랑 공원에 갈 거예요.|If it's nice this weekend, I'll go to the park with my family.
+3|daily|늦게 잤더니 오늘 아침에 일어나기가 힘들었어요.|I went to bed late, so it was hard to get up this morning.
+3|daily|친구가 추천해 준 책을 읽고 있는데 정말 좋아요.|I'm reading a book that my friend recommended, and it's really good.
+3|daily|운전할 때는 보통 음악이나 뉴스를 들어요.|When I drive, I usually listen to music or the news.
+3|work|자료를 검토한 다음 내일까지 의견을 드리겠습니다.|After I review the materials, I'll give you my feedback by tomorrow.
+3|work|일정이 바뀌면 가능한 한 빨리 알려 주세요.|If the schedule changes, please let me know as soon as possible.
+3|work|지난 회의에서 얘기한 문제가 아직 해결되지 않았어요.|The problem we talked about in the last meeting isn't solved yet.
+3|work|제가 제대로 이해했는지 확인하고 싶습니다.|I'd like to make sure that I understood this correctly.
+3|work|예산이 부족해서 계획을 조금 바꿔야 해요.|We don't have enough budget, so we need to change the plan a little.
+3|work|다음 주에 출장이 있어서 회의에 참석할 수 없어요.|I have a business trip next week, so I can't join the meeting.
+3|work|이 보고서는 우리 팀이 지난달에 한 일을 요약한 겁니다.|This report is a summary of what our team did last month.
+3|work|고객이 요청한 변경 사항을 오늘 반영하겠습니다.|I'll make the changes that the customer asked for today.
+3|work|질문이 있으시면 발표가 끝난 뒤에 해 주세요.|If you have any questions, please ask after the presentation is over.
+3|work|저는 이 분야에서 십 년째 일하고 있습니다.|I've been working in this field for ten years now.
+3|work|그 결정을 내리기 전에 데이터를 더 봐야 합니다.|We need to look at more data before we make that decision.
+3|work|잘 안 들리는데 조금 더 크게 말씀해 주시겠어요?|I can't hear you well, so could you speak a little louder?
+4|travel|예약할 때 금연실을 요청했는데 방에서 담배 냄새가 나요.|I asked for a non-smoking room when I booked, but my room smells like smoke.
+4|travel|공항에서 호텔까지 가는 가장 빠른 방법이 뭔지 알려 주시겠어요?|Could you tell me what the fastest way is to get from the airport to the hotel?
+4|travel|제 비행기가 취소됐다고 들었는데 오늘 출발하는 다른 편이 있나요?|I heard my flight was canceled, so is there another one that leaves today?
+4|travel|어제 여기서 이걸 샀는데 호텔에 돌아가서 보니 고장 나 있었어요.|I bought this here yesterday, but when I got back to the hotel, it was broken.
+4|travel|회의가 예상보다 길어지고 있어서 저녁 예약을 한 시간 뒤로 미루고 싶어요.|My meeting is running longer than expected, so I'd like to move my dinner reservation back an hour.
+4|travel|체크아웃한 뒤에 오늘 저녁까지 짐을 맡아 주실 수 있는지 궁금합니다.|I was wondering if you could keep my bags until this evening after I check out.
+4|travel|제가 알레르기가 있어서 그러는데 주문하기 전에 이 음식에 뭐가 들어가는지 알려 주시겠어요?|I have an allergy, so could you tell me what's in this dish before I order?
+4|travel|인터넷에서 본 가격이 여기 가격과 달라서 확인하고 싶어요.|The price I saw online is different from the one here, so I'd like to check.
+4|travel|택시 기사님이 추천해 준 식당에 갔는데 기대보다 훨씬 좋았어요.|I went to the restaurant the taxi driver recommended, and it was much better than I expected.
+4|travel|갈아탈 시간이 한 시간밖에 없어서 다음 비행기를 탈 수 있을지 걱정돼요.|I only have one hour to transfer, so I'm worried about making my next flight.
+4|travel|열쇠를 방 안에 두고 나왔는데 누가 문을 좀 열어 주실 수 있나요?|I left my key inside the room, so could someone open the door for me?
+4|travel|여기는 처음인데 제가 가 볼 만한 곳을 추천해 주시겠어요?|This is my first time here, so could you recommend some places I should visit?
+4|travel|예약한 것보다 작은 차를 받았으니 제가 예약한 차로 주세요.|I got a smaller car than the one I reserved, so please give me the one I booked.
+4|travel|저는 콘퍼런스에 참석하러 왔고 닷새 뒤에 한국으로 돌아갑니다.|I'm here to attend a conference, and I'm going back to Korea in five days.
+4|travel|제 가방 하나가 아직 안 나왔는데 누구한테 물어봐야 할지 모르겠어요.|One of my bags hasn't come out yet, and I don't know who I should ask.
+4|travel|두 시간 전에 룸서비스를 주문했는데 아직 아무것도 받지 못했어요.|I ordered room service two hours ago, but I still haven't received anything.
+4|travel|시내 투어를 예약하고 싶은데 영어 가이드가 있는 걸로 하고 싶어요.|I'd like to book a city tour, and I'd prefer one with an English guide.
+4|travel|길을 잘못 든 것 같은데 이 지도에서 우리가 어디 있는지 알려 주시겠어요?|I think I took a wrong turn, so could you show me where we are on this map?
+4|travel|제 카드가 안 되는 것 같은데 다른 카드로 다시 해 봐도 될까요?|It looks like my card isn't working, so can I try again with a different one?
+4|travel|내일 아침 일찍 떠나야 해서 오늘 밤에 계산하고 싶어요.|I have to leave early tomorrow morning, so I'd like to pay my bill tonight.
+4|travel|이 근처에서 현지 사람들이 자주 가는 식당을 알고 싶어요.|I'd like to know about a restaurant near here where local people often go.
+4|travel|비행기에서 내릴 때 좌석에 재킷을 두고 내린 것 같아요.|I think I left my jacket on my seat when I got off the plane.
+4|travel|약속에 늦을 것 같으니 가능한 한 가장 빠른 길로 가 주세요.|I'm going to be late for my appointment, so please take the fastest route you can.
+4|travel|인터넷이 계속 끊겨서 일을 할 수가 없는데 누가 좀 봐 주실 수 있나요?|The internet keeps cutting out and I can't work, so can someone take a look at it?
+4|travel|창가 자리를 예약했는데 통로 자리를 받았으니 확인해 주시겠어요?|I reserved a window seat but got an aisle seat, so could you please check that?
+4|travel|세일 중이라고 쓰여 있었는데 계산할 때 할인이 적용되지 않았어요.|The sign said it was on sale, but the discount wasn't applied when I paid.
+4|travel|기차를 잘못 탄 것 같은데 다음 역에서 내려서 갈아타야 하나요?|I think I'm on the wrong train, so should I get off at the next station and transfer?
+4|travel|일곱 시에 네 명 자리를 예약하고 싶은데 조용한 자리면 정말 좋겠어요.|I'd like to book a table for four at seven, and a quiet one would be great.
+4|travel|호텔에서 공항으로 가는 셔틀이 있다고 들었는데 어디서 타나요?|I heard there's a shuttle from the hotel to the airport, so where do I catch it?
+4|travel|이게 정말 마음에 드는데 가격을 조금 낮춰 주실 방법이 있을까요?|I really like this, but is there any way you could lower the price a little?
+4|daily|이번 주말에 등산을 가려고 했는데 비가 와서 그냥 집에서 쉬었어요.|I was going to go hiking this weekend, but it rained, so I just rested at home.
+4|daily|아이가 요즘 영어에 푹 빠져서 저도 공부를 시작했어요.|My kid has gotten really into English lately, so I've started studying it too.
+4|daily|십 년쯤 전에 배운 걸 거의 다 잊어버린 느낌이에요.|I feel like I've forgotten almost everything that I learned about ten years ago.
+4|daily|건강을 위해서 술을 줄이고 일주일에 세 번 운동하려고 해요.|For my health, I'm trying to drink less and work out three times a week.
+4|daily|지난번에 추천해 준 식당에 가 봤는데 너무 맛있어서 또 가고 싶어요.|I tried the restaurant you recommended last time, and it was so good I want to go again.
+4|daily|출퇴근에 편도로 한 시간이 걸려서 그 시간에 뭔가 배우려고 해요.|My commute takes an hour each way, so I'm trying to learn something during that time.
+4|daily|돈을 더 버는 것보다 가족과 시간을 보내는 게 더 중요하다고 생각해요.|I think spending time with my family is more important than making more money.
+4|daily|처음에는 쉬울 줄 알았는데 알고 보니 생각보다 어려웠어요.|At first I thought it would be easy, but it turned out to be harder than I expected.
+4|daily|내일 비가 안 오면 아이들을 데리고 동물원에 갈까 생각 중이에요.|If it doesn't rain tomorrow, I'm thinking about taking the kids to the zoo.
+4|daily|제가 사는 동네는 조용하고 지하철이 가까워서 살기 편해요.|The area where I live is quiet and close to the subway, so it's easy to live there.
+4|daily|요즘 물가가 너무 올라서 외식을 덜 하고 있어요.|Prices have gone up so much lately that I've been eating out less often.
+4|daily|어렸을 때부터 수영을 배우고 싶었는데 드디어 지난달에 시작했어요.|I've wanted to learn to swim since I was a kid, and I finally started last month.
+4|daily|스트레스를 받으면 보통 혼자 산책하면서 머리를 식혀요.|When I'm stressed, I usually take a walk by myself and clear my head.
+4|daily|그 말이 맞을 수도 있지만 결정하기 전에 조금 더 생각해 보고 싶어요.|That might be true, but I'd like to think about it a little more before I decide.
+4|daily|주말마다 부모님 댁에 가는데 차로 두 시간쯤 걸려요.|I visit my parents every weekend, and it takes about two hours to get there by car.
+4|daily|잠을 충분히 못 자면 다음 날 일에 집중하기가 정말 힘들어요.|If I don't get enough sleep, it's really hard to focus on work the next day.
+4|daily|친구가 다음 달에 결혼해서 무슨 선물을 살지 고민하고 있어요.|My friend is getting married next month, so I'm trying to decide what gift to buy.
+4|daily|예전에는 아침을 걸렀는데 요즘은 조금이라도 꼭 뭔가를 먹어요.|I used to skip breakfast, but these days I always eat something, even if it's small.
+4|work|지난 분기보다 매출이 올랐지만 비용도 올라서 이익은 거의 같습니다.|Sales went up from last quarter, but costs went up too, so our profit is about the same.
+4|work|이 일정은 맞추기 어려울 것 같은데 마감을 일주일 미룰 수 있을까요?|I don't think we can make this schedule, so could we push the deadline back one week?
+4|work|제 메일을 읽어 보셨는지 궁금해서 연락드렸습니다.|I'm reaching out because I was wondering if you had a chance to read my email.
+4|work|회의를 시작하기 전에 오늘 다룰 내용을 빠르게 짚어 보겠습니다.|Before we start the meeting, let me quickly go over what we're going to cover today.
+4|work|두 가지 안이 있는데 비용이 덜 드는 첫 번째 안을 추천합니다.|There are two options, and I recommend the first one because it costs less.
+4|work|새 제도를 들여오기 전에 직원들 생각을 들어 봐야 한다고 봅니다.|I think we should listen to what employees think before we bring in the new system.
+4|work|말씀하신 내용은 이해하지만 저희 상황도 고려해 주시면 좋겠습니다.|I understand what you said, but I hope you can also consider our situation.
+4|work|담당자가 휴가 중이라 다음 주 월요일에 답변드릴 수 있습니다.|The person in charge is on vacation, so we'll be able to answer you next Monday.
+4|work|이 프로젝트가 늦어진 건 초반에 요구 사항이 여러 번 바뀌었기 때문입니다.|This project is late because the requirements changed several times at the beginning.
+4|work|시간이 많지 않으니 가장 중요한 안건부터 시작하고 싶습니다.|We don't have much time, so I'd like to start with the most important item first.
+4|work|지난번에 합의한 것과 다른 것 같아서 다시 확인하고 싶습니다.|This seems different from what we agreed on last time, so I'd like to check again.
+4|work|결정을 내리기 전에 팀과 상의할 시간이 며칠 필요합니다.|I need a few days to talk it over with my team before I make a decision.
+5|travel|체크인하려고 합니다. 제 이름으로 삼 박 예약했어요.|I'd like to check in. I have a reservation for three nights under my name.
+5|travel|방에 문제가 있어요. 샤워기에서 물이 새는데 고쳐 주시거나 다른 방으로 옮겨 주실 수 있나요?|There's a problem with my room. The shower is leaking, so could you fix it or move me to another room?
+5|travel|제 가방이 도착하지 않았어요. 찾으면 호텔로 보내 주실 수 있나요?|My bag didn't arrive. Could you send it to my hotel when you find it?
+5|travel|출장으로 왔습니다. 회의 몇 개에 참석하고 금요일에 돌아갑니다.|I'm here on business. I'll attend some meetings and go back on Friday.
+5|travel|주문이 잘못 나온 것 같아요. 저는 스테이크가 아니라 파스타를 시켰어요.|I think this is the wrong order. I ordered the pasta, not the steak.
+5|travel|비행기를 놓쳤어요. 추가 요금 없이 다음 편으로 바꿀 수 있을까요?|I missed my flight. Can I change to the next one without paying extra?
+5|travel|이 주소로 가 주세요. 그리고 가는 길에 현금 인출기에 잠깐 들를 수 있을까요?|Please take me to this address. And could we stop at an ATM on the way?
+5|travel|이걸 어제 샀어요. 사이즈가 안 맞아서 환불받고 싶습니다.|I bought this yesterday. It doesn't fit, so I'd like a refund.
+5|travel|실례합니다, 길 좀 물어도 될까요? 여기서 시청까지 걸어서 얼마나 걸려요?|Excuse me, can I ask for directions? How long does it take to walk to city hall from here?
+5|travel|오늘 밤 방 있나요? 예약은 안 했고 저 혼자예요.|Do you have a room for tonight? I don't have a reservation, and it's just me.
+5|travel|저는 견과류 알레르기가 있어요. 이 메뉴에서 견과류가 안 들어간 음식이 뭐예요?|I'm allergic to nuts. Which dishes on this menu don't have any nuts in them?
+5|travel|체크아웃을 늦게 하고 싶어요. 비행기가 저녁이라 두 시까지 있어도 될까요?|I'd like a late checkout. My flight is in the evening, so could I stay until two?
+5|travel|표를 잃어버린 것 같아요. 예약 번호가 있으면 새로 받을 수 있나요?|I think I lost my ticket. Can I get a new one if I have my booking number?
+5|travel|죄송하지만 여기가 제 자리인 것 같아요. 표를 확인해 주시겠어요?|Sorry, but I think this is my seat. Could you check your ticket, please?
+5|travel|방이 너무 추워요. 히터 켜는 법을 알려 주시거나 담요를 하나 더 가져다주세요.|My room is too cold. Please show me how to turn on the heater or bring me another blanket.
+5|travel|선물을 찾고 있어요. 오십 달러 정도로 뭘 추천하시겠어요?|I'm looking for a gift. What would you suggest for around fifty dollars?
+5|travel|다섯 시까지 공항에 가야 해요. 지금 출발하면 시간 안에 갈 수 있을까요?|I need to be at the airport by five. If we leave now, can we make it in time?
+5|travel|계산서가 잘못된 것 같아요. 와인을 한 병만 시켰는데 두 병으로 나와 있어요.|I think there's a mistake on the bill. We only ordered one bottle of wine, but it says two.
+5|travel|사흘 동안 차를 빌리고 싶어요. 보험을 포함한 가격을 알려 주세요.|I'd like to rent a car for three days. Please tell me the price including insurance.
+5|travel|몸이 좀 안 좋아요. 근처에 영어가 통하는 병원이나 약국이 있나요?|I'm not feeling well. Is there a hospital or pharmacy nearby where they speak English?
+5|travel|예약을 바꾸려고 전화했어요. 내일 밤에서 그다음 날 밤으로 옮길 수 있나요?|I'm calling to change my reservation. Can I move it from tomorrow night to the night after?
+5|travel|이 가방은 제가 들고 탈게요. 안에 노트북이 있어서 부치고 싶지 않아요.|I'll carry this bag on with me. My laptop is inside, so I don't want to check it.
+5|travel|방 청소 좀 부탁드려도 될까요? 저는 두 시간쯤 나가 있을 거예요.|Could you clean my room, please? I'll be out for about two hours.
+5|travel|여행은 처음이 아니지만 이 도시는 처음이에요. 하루밖에 없다면 어디를 가야 할까요?|It's not my first trip, but it's my first time in this city. Where should I go if I only have one day?
+5|travel|방금 주문했는데 바꿔도 될까요? 커피 대신 차로 부탁드려요.|I just ordered, but can I change it? I'd like tea instead of coffee, please.
+5|travel|일행이 아직 안 왔어요. 십 분쯤 뒤에 주문해도 괜찮을까요?|The rest of my group isn't here yet. Is it okay if we order in about ten minutes?
+5|travel|표는 인터넷으로 샀어요. 그런데 휴대폰이 꺼져서 보여 드릴 수가 없네요.|I bought my ticket online. But my phone is dead, so I can't show it to you.
+5|travel|여기는 와이파이가 잘 안 되네요. 일을 해야 하는데 연결이 더 잘 되는 곳이 있을까요?|The Wi-Fi isn't working well here. I need to work, so is there a place with a better connection?
+5|travel|정말 잘 지내다 갑니다. 다음에 이 도시에 오면 꼭 다시 여기 묵을게요.|I had a great stay. I'll definitely stay here again next time I'm in town.
+5|travel|신고할 물건은 없습니다. 가방에는 옷이랑 가족에게 줄 작은 선물만 있어요.|I have nothing to declare. There are only clothes and some small gifts for my family in my bag.
+5|daily|요즘 영어 말하기를 연습하고 있어요. 읽는 건 괜찮은데 말이 빨리 안 나와요.|I've been practicing speaking English lately. I can read fine, but the words don't come out quickly.
+5|daily|이번 주말에 특별한 계획은 없어요. 날씨가 좋으면 가족이랑 드라이브나 갈까 해요.|I don't have any special plans this weekend. If the weather is nice, I might go for a drive with my family.
+5|daily|저는 서울 근처에 살아요. 회사까지 차로 사십 분쯤 걸려요.|I live near Seoul. It takes about forty minutes to drive to work.
+5|daily|어제는 할 일이 많아서 늦게까지 일했어요. 그래서 오늘은 일찍 퇴근하려고요.|I worked late yesterday because I had a lot to do. So I'm going to leave early today.
+5|daily|그 드라마는 아직 못 봤어요. 다들 재미있다고 해서 이번 주말에 볼 계획이에요.|I haven't watched that show yet. Everyone says it's good, so I'm planning to watch it this weekend.
+5|daily|제 취미는 요리예요. 주말에는 가족을 위해 새로운 요리를 만들어 보는 걸 좋아해요.|My hobby is cooking. On weekends, I like to try making new dishes for my family.
+5|daily|초대해 줘서 고마워요. 그런데 그날은 이미 약속이 있어서 못 갈 것 같아요.|Thank you for inviting me. But I already have plans that day, so I don't think I can make it.
+5|daily|요즘 건강에 신경을 쓰고 있어요. 그래서 엘리베이터 대신 계단으로 다녀요.|I've been paying attention to my health lately. So I take the stairs instead of the elevator.
+5|daily|미안한데 방금 뭐라고 했어요? 잠깐 딴생각을 하고 있었어요.|Sorry, what did you just say? I was thinking about something else for a moment.
+5|daily|새로 살 집을 찾고 있어요. 지금 집은 좋은데 회사에서 너무 멀어요.|I'm looking for a new place to live. My place now is nice, but it's too far from work.
+5|daily|저는 아침형 인간이 아니에요. 그래서 중요한 일은 보통 오후에 해요.|I'm not a morning person. So I usually do important things in the afternoon.
+5|daily|정말 오랜만이에요. 마지막으로 만난 게 벌써 일 년이나 됐네요.|It's been a long time. It's already been a year since we last met.
+5|daily|그 얘기 들으니 안타깝네요. 제가 도울 일이 있으면 알려 주세요.|I'm sorry to hear that. Please let me know if there's anything I can do to help.
+5|daily|저녁은 제가 살게요. 지난번에 사 주셨으니까 이번에는 제 차례예요.|Dinner is on me. You paid last time, so it's my turn this time.
+5|daily|한국 음식 드셔 보신 적 있어요? 없으시면 제가 좋은 식당을 알려 드릴게요.|Have you ever tried Korean food? If you haven't, I can tell you about a good restaurant.
+5|daily|어젯밤에 비가 많이 왔어요. 그래서 오늘 아침 출근길이 평소보다 훨씬 막혔어요.|It rained a lot last night. So traffic was much worse than usual on my way to work this morning.
+5|daily|저도 그렇게 생각해요. 다만 시간이 조금 더 필요할 것 같아요.|I think so too. I just think we need a little more time.
+5|daily|올해 목표는 영어로 편하게 말하는 거예요. 그래서 매일 운전하면서 연습해요.|My goal this year is to speak English comfortably. So I practice every day while I drive.
+5|work|먼저 제 소개를 하겠습니다. 저는 한국 본사에서 왔고 이 프로젝트를 맡고 있습니다.|Let me introduce myself first. I'm from the head office in Korea, and I'm in charge of this project.
+5|work|일정을 바꿔야 할 것 같습니다. 목요일 회의를 금요일 오전으로 옮겨도 괜찮을까요?|I'm afraid we need to change the schedule. Would it be okay to move Thursday's meeting to Friday morning?
+5|work|좋은 지적입니다. 그 부분은 다시 살펴보고 다음 주에 답변드리겠습니다.|That's a good point. We'll look at that part again and get back to you next week.
+5|work|죄송하지만 잘 이해하지 못했습니다. 조금 더 천천히 다시 설명해 주시겠어요?|I'm sorry, but I didn't quite understand. Could you explain it again a little more slowly?
+5|work|오늘 회의의 목표는 두 가지입니다. 진행 상황을 공유하고 다음 단계를 정하겠습니다.|There are two goals for today's meeting. We'll share our progress and decide on the next steps.
+5|work|그 제안에는 동의하기 어렵습니다. 비용이 너무 많이 들고 시간도 부족합니다.|I can't really agree with that proposal. It costs too much, and we don't have enough time.
+5|work|자료는 회의가 끝난 뒤에 보내 드리겠습니다. 질문이 있으면 편하게 연락 주세요.|I'll send you the materials after the meeting. Please feel free to contact me if you have any questions.
+5|work|지금 통화 괜찮으세요? 계약 조건에 대해 확인할 게 두 가지 있습니다.|Is this a good time to talk? I have two things to check about the terms of the contract.
+5|work|이번 분기 결과는 기대보다 좋았습니다. 특히 해외 매출이 작년보다 이십 퍼센트 늘었습니다.|The results this quarter were better than expected. In particular, overseas sales grew twenty percent from last year.
+5|work|그건 제가 답변드리기 어렵습니다. 담당자에게 확인하고 메일로 알려 드리겠습니다.|I'm not the right person to answer that. I'll check with the person in charge and let you know by email.
+5|work|오늘 논의한 내용을 정리하겠습니다. 다음 주까지 각자 맡은 일을 끝내고 다시 모이기로 했습니다.|Let me sum up what we discussed today. We agreed to finish our own tasks by next week and meet again.
+5|work|초대해 주셔서 감사합니다. 이번 방문이 두 회사 모두에게 좋은 기회가 되길 바랍니다.|Thank you for inviting me. I hope this visit will be a good opportunity for both of our companies.
