@@ -34,6 +34,7 @@ h1 { font-size: 11vw; margin: 6vh 0 2vh; text-align: center; }
   flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center;
   text-align: center; font-weight: 700; line-height: 1.22; word-break: keep-all; overflow: hidden; padding: 2vh 0;
 }
+.answer.ko { color: #6cb6ff; font-weight: 600; }
 .sub { min-height: 14vh; font-size: 5.2vw; color: #a9b6c4; text-align: center; line-height: 1.4; margin-bottom: 2vh; overflow: hidden; }
 .sub b { color: #f2f5f8; font-weight: 600; }
 

@@ -14,11 +14,12 @@ const FLAGS = {
 };
 const CONFIG = {
   level: 2,                 // 시작 수준 (2단계부터 저장·자동 조정)
-  waitMs: 10000,            // 말을 시작할 때까지 기다리는 시간 (2단계부터 자동 조정)
+  waitMs: 20000,            // 말을 시작할 때까지 기다리는 시간 (2단계부터 자동 조정)
   tailMs: 2000,             // 말하다 멈춰도 이만큼은 더 기다림
   lookMs: 1500,             // 정답을 들려준 뒤 잠깐 볼 시간
   shadowWaitMs: 5000,       // 따라 말하기: 이만큼 조용하면 다음으로
   shadowMax: 5,             // 따라 말하기 최대 횟수
+  recallWaitMs: 10000,      // 안 보고 다시 말하기: 말을 시작할 때까지 기다리는 시간
   sessionMin: 20,
   drillShare: 0.75,         // 20분 중 드릴 15분
 };
@@ -40,12 +41,15 @@ function show(id) { for (const s of ['home', 'session', 'done']) $(s).hidden = s
 function setStatus(text, cls) { const el = $('status'); el.textContent = text; el.className = 'status ' + (cls || ''); }
 function setAnswer(text) {
   const el = $('answer');
+  el.classList.remove('ko');
   el.textContent = text || '';
   const n = (text || '').length;
   const vw = n <= 20 ? 12 : n <= 40 ? 10 : n <= 70 ? 8 : n <= 110 ? 6.6 : 5.6;
   const base = Math.min(window.innerWidth, 420) / 100; // PC에서는 폰 폭 기준
   el.style.fontSize = (vw * base) + 'px';
 }
+// 한국어 문제 자막(영어 정답 자리에 크게)
+function setQuestion(text) { setAnswer(text); $('answer').classList.add('ko'); }
 function setSub(html) { $('sub').innerHTML = html || ''; }
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
@@ -98,7 +102,7 @@ async function hearAnswer(item) {
     if (r.cancelled || stopRequested) return { stop: true };
     const cmd = parseCommand(r.text);
     if (cmd) log('명령: ' + cmd);
-    if (cmd === 'repeat') { setStatus('문제 듣기', 'ask'); setSub(''); await speak(item.ko, 'ko-KR'); if (stopRequested) return { stop: true }; continue; }
+    if (cmd === 'repeat') { setStatus('문제 듣기', 'ask'); setQuestion(item.ko); await speak(item.ko, 'ko-KR'); if (stopRequested) return { stop: true }; continue; }
     if (cmd === 'skip' || cmd === 'next') return { text: '', skipped: true };
     if (cmd === 'stop' || cmd === 'talk') { stopRequested = true; return { stop: true }; } // 역할극은 4단계에서 연결
     log(r.timedOut ? '대기 시간 지남' : '인식: ' + r.text);
@@ -107,9 +111,10 @@ async function hearAnswer(item) {
 }
 
 async function runItem(item) {
-  // 1. 한국어 문제 (소리로만)
+  // 1. 한국어 문제: 소리 + 자막
   setAnswer(''); setSub('');
   setStatus('문제 듣기', 'ask');
+  setQuestion(item.ko);
   log('문제 ' + item.id + ': ' + item.ko);
   await speak(item.ko, 'ko-KR');
   if (stopRequested) return;
@@ -144,6 +149,31 @@ async function runItem(item) {
     if (cmd === 'stop' || cmd === 'talk') { stopRequested = true; return; }
     if (cmd === 'repeat') { setStatus('정답', res.pass ? 'pass' : 'fail'); await speak(item.en, 'en-US'); continue; }
     if (cmd === 'next' || cmd === 'skip' || r.timedOut || !r.text) break;
+  }
+  if (stopRequested) return;
+  // 7. 안 보고 한 번 더: 영어를 가리고 한국어만 보고 다시 말함. 못 하면 정답을 한 번 더 듣고 따라 함.
+  for (let n = 0; n < 2 && !stopRequested; n++) {
+    setStatus('안 보고 한 번 더', 'speak');
+    setQuestion(item.ko); setSub('');
+    const r = await listen({ startTimeout: CONFIG.recallWaitMs, tailMs: CONFIG.tailMs });
+    if (r.cancelled || stopRequested) return;
+    const cmd = parseCommand(r.text);
+    if (cmd === 'stop' || cmd === 'talk') { stopRequested = true; return; }
+    if (cmd === 'next' || cmd === 'skip') break;
+    const again = cmd === 'repeat' ? { pass: false } : (r.text ? await judge(item, r.text) : { pass: false });
+    if (!cmd) log('다시 말하기: ' + (r.text || '(무응답)') + ' → ' + (again.pass ? '통과' : '실패'));
+    setStatus(again.pass ? '통과' : '정답', again.pass ? 'pass' : 'fail');
+    setAnswer(item.en);
+    setSub((r.text && !cmd ? '내가 한 말: <b>' + esc(r.text) + '</b><br>' : '') + esc(item.ko));
+    if (again.pass) { await sleep(CONFIG.lookMs); break; }
+    await speak(item.en, 'en-US');
+    if (stopRequested) return;
+    setStatus('따라 말하기', 'speak');
+    const sh = await listen({ startTimeout: CONFIG.shadowWaitMs, idleMs: 2500, tailMs: 1200, maxMs: 20000 });
+    if (sh.cancelled || stopRequested) return;
+    const c2 = parseCommand(sh.text);
+    if (c2 === 'stop' || c2 === 'talk') { stopRequested = true; return; }
+    if (c2 === 'next' || c2 === 'skip') break;
   }
   if (stopRequested) return;
   session.queue.report(item, res.pass);
